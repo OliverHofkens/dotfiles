@@ -1,0 +1,3 @@
+theme = "auto"
+
+default_approval_policy = "smart-approve"
